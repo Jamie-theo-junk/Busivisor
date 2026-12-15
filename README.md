@@ -1,6 +1,6 @@
-# IdeaProjects 💡
+# IdeaGauge 💡
 
-IdeaProjects is an Android application designed to help users **evaluate and rank their business ideas**. The app uses **Google Gemini AI** to analyze your ideas, provide recommendations, and rank them so you can quickly see which ideas have the most potential.  
+IdeaGauge is an Android application designed to help users **evaluate and rank their business ideas**. The app uses **Google Gemini AI** to analyze your ideas, provide recommendations, and rank them so you can quickly see which ideas have the most potential.  
 
 It’s built with a modern architecture and provides a smooth user experience with a clean and intuitive interface.  
 
